@@ -1,5 +1,7 @@
-My side bar:
 
-- [PyMAPDL Docs](https://mapdl.docs.pyansys.com/release/0.64/)
-- [PyMAPDL Docs](https://mapdl.docs.pyansys.com/release/0.64/)
-- [PyMAPDL Docs](https://mapdl.docs.pyansys.com/release/0.64/)
+# Useful links
+
+* [Troubleshooting](https://mapdl.docs.pyansys.com/release/0.64/user_guide/troubleshoot.html)
+* [Learning PyMAPDL](https://mapdl.docs.pyansys.com/release/0.64/getting_started/learning.html)
+* [Frequently asked questions](https://mapdl.docs.pyansys.com/release/0.64/getting_started/faq.html)
+* [Contributing](https://mapdl.docs.pyansys.com/release/0.64/getting_started/contribution.html)
